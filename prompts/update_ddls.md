@@ -24,7 +24,7 @@ The following are the updating rules:
 
 1. Before updating, you should first read `@homepage/_data/ddls.yml` to get the required fields for each tracked conferences.
 2. You should check the conference data in the official website to make sure the data is correct.
-3. ASPLOS, EuroSys, FAST, NSDI, ICS have multiple submission cycles. Each cycle should be treated as a separate conference.
+3. EuroSys, FAST, NSDI, CGO and SoCC have multiple submission cycles. Each cycle should be treated as a separate conference. ASPLOS had multiple cycles through ASPLOS 2027 and returns to a single annual deadline from ASPLOS 2028.
 4. If the conference data does not pass, you should keep it as it will be presented in the past deadlines section.
 5. If the two years' conference data are available and the old one's date is not passed, you should present both of them.
 6. If the conference date passed, you should delete the old one and only present the one of next year.
